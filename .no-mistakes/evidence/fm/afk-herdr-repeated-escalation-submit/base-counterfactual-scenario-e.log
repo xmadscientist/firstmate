@@ -1,0 +1,4 @@
+base_commit=87681a40777bb061ef923ef98b494cd7ef6054b6
+lab_session=fm-lab-afk-herdr-repeat-26656-16350
+not ok - Scenario E: shutdown re-injected a delivery after Herdr had confirmed it
+expected-red - base commit reproduced confirmed-submit shutdown regression (rc=1)
